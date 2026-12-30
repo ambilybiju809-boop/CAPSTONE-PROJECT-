@@ -108,6 +108,8 @@ The analysis helps identify production patterns, variations in crop yield and di
 **Created Using:** Python and Jupyter Notebook
 
 **Project Status:** Completed 
+
+---
 <img width="800" height="587" alt="Screenshot 2026-12-30 131307" src="https://github.com/user-attachments/assets/ac5c9bce-f9e9-450e-a1e8-5192106d780c" />
 <img width="1071" height="622" alt="Screenshot 2026-12-30 131219" src="https://github.com/user-attachments/assets/82e7ecdb-d83c-450d-9568-3e69a7f1112b" />
 <img width="1122" height="640" alt="Screenshot 2026-12-30 131156" src="https://github.com/user-attachments/assets/31895f65-d449-47e4-b688-ca2b70dc11fb" />
